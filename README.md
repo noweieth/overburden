@@ -72,7 +72,7 @@ npm install
 npm start
 ```
 
-|                                   |                                                    |
+| Command                           | What it does                                       |
 | :-------------------------------- | :------------------------------------------------- |
 | `npm run dev`                     | The demo page, which reloads when you change it    |
 | `npm test`                        | Unit tests                                         |
