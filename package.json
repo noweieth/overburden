@@ -1,0 +1,41 @@
+{
+  "name": "overburden",
+  "version": "1.0.0",
+  "private": true,
+  "description": "What is an AI coding agent carrying in its context, and what does it cost to keep it there? Reads Claude Code and Codex logs on your own machine.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "overburden": "dist/node/main.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "start": "node src/node/main.ts",
+    "build": "tsc && vite build && vite build --config vite.node.config.ts",
+    "prepare": "npm run build",
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "test:e2e": "npm run build && playwright test",
+    "verify": "node scripts/verify.ts"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "^6.0.1",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,21 @@
+[
+  { "path": "isobath/8899d818-977d-6aa2-2466-92996dcc5940.jsonl", "size": 1893281 },
+  {
+    "path": "isobath/8899d818-977d-6aa2-2466-92996dcc5940/subagents/agent-47871e09ba2e1d0db.jsonl",
+    "size": 66001
+  },
+  {
+    "path": "isobath/8899d818-977d-6aa2-2466-92996dcc5940/subagents/agent-99fc0844270fd1ac1.jsonl",
+    "size": 30630
+  },
+  {
+    "path": "isobath/8899d818-977d-6aa2-2466-92996dcc5940/subagents/agent-ef5e7c9ab3d27c381.jsonl",
+    "size": 42825
+  },
+  { "path": "isobath/8beb0396-68ca-b6b6-d77d-f9f302fca3bd.jsonl", "size": 54554 },
+  { "path": "isobath/a1788aa9-0911-5387-c4ba-c18ecaa0cf30.jsonl", "size": 125952 },
+  { "path": "codex/rollout-2026-12-26T19-05-00-11a4538f-d0b3-1fd7-b07a-f3d33c2b58fc.jsonl", "size": 60006 },
+  { "path": "codex/rollout-2026-12-24T10-32-00-adb0651e-ca5b-96b0-bcd4-edccfaa022b4.jsonl", "size": 39041 },
+  { "path": "isobath/a3821c48-4ac4-33ab-47ba-899611e56a90.jsonl", "size": 195764 },
+  { "path": "isobath/bc3919b7-e3cb-a074-e4cb-40c3417f31d5.jsonl", "size": 100694 }
+]
