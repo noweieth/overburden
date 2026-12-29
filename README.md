@@ -35,7 +35,7 @@ In mining, overburden is the rock that has to be moved before you get to what yo
 - **It agrees with Claude Code**, which writes down its own totals when a session ends. 43 of 46 sessions have exactly the same tokens, and the same cost to a hundredth of a cent. The others had a few calls that are not in their logs. (These are the sessions of the newest version that were never compacted. A compaction makes calls that are not logged.)
 - **Half of all sizes are measured.** The other half came together with other pieces, so their sizes are estimated and marked "about". Tested on pieces with a known size, that puts 1.7% of the tokens on the wrong piece.
 
-86 unit tests and 25 browser tests cover the rest.
+86 unit tests and 28 browser tests cover the rest.
 
 ## How it works
 

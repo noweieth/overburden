@@ -76,7 +76,8 @@ function Loaded({ library, path, log, session }: Props & { log: Log }) {
   const { time: started } = core.calls[0]
   const { time: ended } = core.calls.at(-1)!
   const isAgent = about.agent !== null
-  const parent = isAgent && session && session.main.path !== path ? session.main : null
+  // An agent can stand in for a session whose own log is missing, or not read yet. It started nothing.
+  const parent = isAgent && session?.main.agent === null ? session.main : null
   const agents = !isAgent && session ? session.agents : []
 
   return (

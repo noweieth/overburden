@@ -1,17 +1,12 @@
-import { mkdtempSync } from 'node:fs'
-import { tmpdir } from 'node:os'
-import { join } from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { costOf, groupPieces } from '../../src/ledger/analyze.ts'
 import type { Log } from '../../src/log/read.ts'
 import { count, dollars } from '../../src/ui/format.ts'
-import { PATHS, readDemo, unpackDemo } from './demo.ts'
+import { PATHS, readDemo } from './demo.ts'
 
 let log: Log
 test.beforeAll(async () => {
-  const folder = mkdtempSync(join(tmpdir(), 'overburden-e2e-'))
-  unpackDemo(folder)
-  log = await readDemo(folder, PATHS[0])
+  log = await readDemo(PATHS[0])
 })
 
 const chartOf = (page: Page) => page.getByRole('slider', { name: 'Call' })
